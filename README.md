@@ -26,59 +26,13 @@ Streamlit UI ◄── AI Explanations ◄── Rules Engine (Recommendation Ag
 (Adviser View)   & Interventions
 ```
 
-## 📂 Project Structure
-```text
-ML-Student Performance Prediction System/
-│
-├── data/                  # Generated synthetic dataset (students.csv)
-├── models/                # Saved trained XGBoost model and schema
-├── src/
-│   ├── generate_data.py   # Synthetic data generation engine
-│   └── train.py           # ML Pipeline training and calibration script
-├── serving/
-│   └── app.py             # FastAPI backend microservice
-├── ui/
-│   └── dashboard.py       # Premium Streamlit UI application
-├── requirements.txt       # Project dependencies
-└── README.md              # Project documentation
-```
 
-## ⚙️ Installation & Usage
-
-**1. Clone or Download Repository**
-Navigate to the project directory in your terminal.
-
-**2. Install Dependencies**
-```bash
-pip install -r requirements.txt
-```
-
-**3. Generate Data & Train Model**
-*(Required only for the first run or if you modify the dataset)*
-```bash
-python src/generate_data.py
-python src/train.py
-```
-
-**4. Start the Backend API (FastAPI)**
-Run the serving layer in a new terminal window:
-```bash
-uvicorn serving.app:app --reload --port 8000
-```
 *(The API will be available at http://localhost:8000/docs)*
 
-**5. Start the Frontend Dashboard (Streamlit)**
-Run the UI in a separate terminal window:
-```bash
-streamlit run ui/dashboard.py
-```
-*(The dashboard will open automatically in your browser)*
+
 
 ## 💼 Business & Startup Viability
 - **B2B SaaS Potential:** Universities can license this predictive model via API to integrate directly into their native LMS (Canvas, Blackboard).
 - **Scalability:** The decoupled architecture (FastAPI + UI) allows the ML processing to scale horizontally on cloud infrastructure (AWS/GCP) via Docker containers.
 - **ROI:** By increasing student retention by just 2%, universities can save millions in lost tuition revenue, making the software pay for itself.
 
-## 👨‍💻 Author
-**Shravani1712** - Data Scientist & AI Engineer
-Building scalable machine learning solutions for real-world impact.
